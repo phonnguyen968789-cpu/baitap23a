@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Game kiểm tra tốc độ 23a</title>
+
+    <!-- Kết nối file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>GAME KIỂM TRA TỐC ĐỘ</h1>
+
+    <div class="thongtin">
+        <p>Người chơi: <span id="player">Chưa hiển thị</span></p>
+
+        <p>
+            Điểm: <span id="score">0</span>
+            &nbsp;&nbsp;
+            Thời gian: <span id="time">30</span> giây
+        </p>
+    </div>
+
+    <div class="nutbam">
+        <input type="number" id="thoigian" value="30" min="1"
+               placeholder="Nhập thời gian">
+
+        <button onclick="batDau()">Bắt đầu trò chơi</button>
+
+        <button onclick="doiMau()">Đổi màu nền trò chơi</button>
+
+        <button onclick="hienThiNguoiChoi()">Người chơi</button>
+    </div>
+
+    <br>
+
+    <div id="arena">
+        <div id="target" onclick="tinhDiem()"></div>
+    </div>
+
+    <h2 id="ketqua"></h2>
+
+    <!-- Kết nối file JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

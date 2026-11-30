@@ -1,0 +1,71 @@
+
+/* Thiết lập giao diện chung */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #eaf2f8;
+}
+
+/* Tiêu đề trò chơi */
+h1 {
+    color: #1e3a5f;
+    margin-top: 30px;
+}
+
+/* Thông tin điểm số và thời gian */
+.thongtin {
+    font-size: 20px;
+    margin: 20px;
+}
+
+/* Khu vực chơi */
+#arena {
+    width: 600px;
+    height: 400px;
+    background: #d5e8f7;
+    border: 3px solid #2471a3;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hình tròn mục tiêu */
+#target {
+    width: 30px;
+    height: 30px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+    cursor: pointer;
+    display: none;
+}
+
+/* Thiết kế các nút bấm */
+button {
+    padding: 12px 20px;
+    background: #2471a3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+    font-size: 15px;
+}
+
+/* Hiệu ứng khi di chuột vào nút */
+button:hover {
+    background: #154360;
+}
+
+/* Ô nhập thời gian */
+input {
+    width: 100px;
+    padding: 10px;
+    font-size: 15px;
+}
+
+/* Hiển thị kết quả */
+#ketqua {
+    color: green;
+    font-size: 24px;
+}
